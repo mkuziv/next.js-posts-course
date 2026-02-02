@@ -10,7 +10,6 @@ export const metadata: Metadata = {
 export default async function UsersPage() {
   const userData: Promise<User[]> = getAllUsers();
   const users = await userData;
-  console.log("hello");
 
   const content = (
     <section>
