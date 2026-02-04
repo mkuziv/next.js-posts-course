@@ -1,9 +1,9 @@
 type Post = {
-  userId: number,
-  id: number,
-  title: string ,
-  body: string
-}
+  userId: number;
+  id: number;
+  title: string;
+  body: string;
+};
 
 type User = {
   id: number;
@@ -26,5 +26,21 @@ type User = {
     name: string;
     catchPhrase: string;
     bs: string;
+  };
+};
+
+type Result = {
+  ns: number;
+  title: string;
+  pageid: number;
+  size: number;
+  wordcount: number;
+  snippet: string;
+  timestamp: string;
+};
+
+type SearchResult = {
+  query?: {
+    search?: Result[];
   };
 };
